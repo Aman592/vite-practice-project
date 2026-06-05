@@ -7,7 +7,6 @@ const Page1content = () => {
     <div className='py-10 flex items-center gap-10 h-[90vh] px-8'>
         <LeftContent />
         <RightContent />
-        
     </div>
   )
 }
